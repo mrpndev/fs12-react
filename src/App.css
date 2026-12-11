@@ -1,0 +1,14 @@
+.header {
+	color: #bebebe;
+}
+
+.counter-container {
+	display: flex;
+	gap: 1em;
+	justify-content: center;
+
+	& button,
+	& span {
+		font-size: 16pt;
+	}
+}
